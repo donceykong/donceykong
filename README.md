@@ -1,4 +1,9 @@
-## Hi there 👋
+[![](https://img.shields.io/badge/🌐%20%20%20Homepage-red??&style=flat-square)](https://donceyalbin.com/)
+[![](https://img.shields.io/badge/Google%20Scholar-%234285F4.svg?&style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=rsHaLVcAAAAJ)
+
+Ph.D. candidate in the Autonomous Robotics and Perception Group (ARPG) at the University of Colorado Boulder.
+
+My research has largely centered around semantic mapping, SLAM, and 3D computer vision. I like understanding how systems work and breaking them down into their subcomponents to improve their interoperability.
 
 <!--
 **donceykong/donceykong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
